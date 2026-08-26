@@ -1,11 +1,8 @@
 {
   "version": 2,
   "functions": {
-    "api/test.js": {
-      "maxDuration": 30
-    }
-  },
-  "rewrites": [
-    { "source": "/api/test", "destination": "/api/test.js" }
-  ]
+    "api/gpu.js": { "maxDuration": 30 },
+    "api/test.js": { "maxDuration": 30 },
+    "api/test-jeton.js": { "maxDuration": 30 }
+  }
 }
